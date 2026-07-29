@@ -27,6 +27,7 @@
         --bb: #ee6730; --bb-purple:#a06bff;
         --tn: #46a049; --tn-dark:#2c7a36;
         --myth: #6b4ba8; --myth-dark:#4a2f86;
+        --rk: #241f33; --rk-crystal:#a855f7; --rk-dark:#5b3590;
         --font-display: 'Lilita One', system-ui, sans-serif;
         --font-body: 'Baloo 2', system-ui, sans-serif;
       }
@@ -255,10 +256,13 @@
       .tile .btn { width: 100%; justify-content: center; }
 
       .wc-face { background: var(--wc); } .f1-face { background: var(--ink); } .bb-face { background: var(--bb); } .tn-face { background: var(--tn); } .myths-face { background: var(--myth); }
+      .rk-face { background: var(--rk); }
       .wc h3 { color: var(--wc-dark); } .f1 h3 { color: var(--f1); } .bb h3 { color: #c24a1c; } .tn h3 { color: var(--tn-dark); } .myths h3 { color: var(--myth-dark); }
+      .rk h3 { color: var(--rk-dark); }
       .wc .btn { background: var(--sun); --edge: var(--sun-dark); }
       .f1 .btn { background: #c70500; --edge: #930300; color: #fff; }
       .bb .btn { background: #7a45e0; --edge: #5a2fbe; color: #fff; }
+      .rk .btn { background: var(--rk-crystal); --edge: var(--rk-dark); color: #fff; }
 
       /* ---------- made by thomas ---------- */
       .made { background: var(--grass); padding: 8px 0 40px; }
@@ -477,6 +481,35 @@
                 <h3>Myth Clash<span class="by">Mythology · battler</span></h3>
                 <p>Collect heroes, gods and monsters from 12 world mythologies, build a team of three, then battle head-to-head — pick your moves and unleash a charged signature ultimate!</p>
                 <span class="btn small">Pick your pantheon <span class="chev">▸</span></span>
+              </span>
+            </a>
+
+            <!-- Rocks: a geode split open, crystals inside. The only dark tile,
+                 because it is the only one that is not a game. -->
+            <a class="tile rk" href="/rocks/" aria-label="Open Rock Detective, the rock and mineral identifier">
+              <span class="scene rk-face" aria-hidden="true">
+                <svg viewBox="0 0 120 44" preserveAspectRatio="xMidYMid meet" width="100%" height="100%" shape-rendering="crispEdges">
+                  <!-- left half of the geode -->
+                  <path d="M22 22 26 12 38 7 52 9 56 20 52 33 38 38 26 34Z" fill="#8d8499" stroke="#1d2330" stroke-width="1.5"/>
+                  <path d="M32 22 35 15 44 12 52 15 52 29 44 32 35 29Z" fill="#2a1740"/>
+                  <path d="M38 14 41 22 38 30 35 22Z" fill="#a855f7"/>
+                  <path d="M46 16 49 22 46 28 43 22Z" fill="#c98bff"/>
+                  <path d="M42 19 44 22 42 25 40 22Z" fill="#ffcf33"/>
+                  <!-- right half, turned away -->
+                  <path d="M98 22 94 12 82 7 68 9 64 20 68 33 82 38 94 34Z" fill="#8d8499" stroke="#1d2330" stroke-width="1.5"/>
+                  <path d="M88 22 85 15 76 12 68 15 68 29 76 32 85 29Z" fill="#2a1740"/>
+                  <path d="M82 14 79 22 82 30 85 22Z" fill="#a855f7"/>
+                  <path d="M74 16 71 22 74 28 77 22Z" fill="#c98bff"/>
+                  <path d="M78 19 76 22 78 25 80 22Z" fill="#ffcf33"/>
+                  <!-- the crack between them -->
+                  <rect x="59" y="6" width="2" height="32" fill="#1d2330"/>
+                </svg>
+              </span>
+              <span class="tile-body">
+                <span class="tag">🔎 New</span>
+                <h3>Rock Detective<span class="by">Rocks &amp; minerals</span></h3>
+                <p>Found a rock? Photograph it and I tell you what it is, how it was made and what it is really worth. Then we prove it together with the same scratch, streak and fizz tests real geologists use.</p>
+                <span class="btn small">Scan a rock <span class="chev">▸</span></span>
               </span>
             </a>
 
