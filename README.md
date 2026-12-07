@@ -10,6 +10,7 @@ repo with Pages enabled is served at `thomasanakin.com/<repo-name>/`:
 |---|---|---|
 | `/` | `gysthq.github.io` (this repo) | Landing page |
 | `/worldcup/` | `worldcup` | World Cup 2026 Cards |
+| `/champions/` | `champions` | Champions League 2026/27 Cards |
 | `/basketball/` | `basketball` | Hoops Cards (NBA & WNBA) |
 | `/tennis/` | `tennis` | Davis Cup Tennis |
 | `/f1/` | `f1` | F1 — Apex Collectors |
